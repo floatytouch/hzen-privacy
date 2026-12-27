@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Hzen (tech.vietbyte.hzen)</title>
+  <style>
+    :root {
+      --ink: #090C1A;
+      --deep: #0E1326;
+      --surface: #141A30;
+      --line: rgba(214, 222, 240, 0.12);
+      --pearl: #E7EBF4;
+      --silver: #9AA4BE;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background-color: var(--ink);
+      color: var(--pearl);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: var(--deep);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 36px 28px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      color: var(--pearl);
+    }
+    p, li {
+      color: var(--silver);
+      font-size: 0.98rem;
+    }
+    strong, code {
+      color: var(--pearl);
+    }
+    code {
+      background-color: var(--surface);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      color: var(--pearl);
+      background-color: var(--surface);
+    }
+    td {
+      color: var(--silver);
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--silver);
+    }
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    .lang-divider {
+      margin: 48px 0 32px;
+      border: 0;
+      border-top: 1px solid var(--line);
+    }
+    a {
+      color: var(--pearl);
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 18px; }
+      table, thead, tbody, th, td, tr { display: block; }
+      th { display: none; }
+      td { padding: 6px 0; border-bottom: 0; }
+      tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy — Hzen</h1>
+      <p class="meta">
+        <strong>Developer:</strong> VietByte Tech Co., Ltd.<br>
+        <strong>Application ID:</strong> <code>tech.vietbyte.hzen</code><br>
+        <strong>Effective Date:</strong> December 26, 2026<br>
+        <strong>Contact Email:</strong> <a href="mailto:admin@vietbyte.tech">admin@vietbyte.tech</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="en-summary">
+      <div class="card">
+        <strong id="en-summary">Summary</strong>
+        <p style="margin-bottom: 0;">
+          Hzen is an offline-first focus and sleep soundscape app. Version 1.0.0 collects,
+          stores on remote servers, tracks, or shares <strong>zero personal data</strong>. There are
+          no user accounts, no advertisements, and no third-party analytics or crash-reporting SDKs.
+        </p>
+      </div>
+
+      <h2>1. Data Collection &amp; Local Storage</h2>
+      <p>
+        Hzen operates locally on your device. All bundled ambient audio stems, real-time DSP noise
+        synthesis, visual scenes, live video loops, and themes are packaged inside the app.
+      </p>
+      <ul>
+        <li><strong>On-device database only:</strong> Your saved mixes, pinned presets, timer preferences, gentle wake-up alarm schedule, bedtime reminder settings, theme selection, and audio comfort settings are stored exclusively on your device in a local SQLite database (via Drift) and Android shared preferences.</li>
+        <li><strong>No analytics or advertising SDKs:</strong> Hzen does not include AdMob, Firebase Analytics, Crashlytics, Facebook SDK, or any behavioral tracking library.</li>
+        <li><strong>No account required:</strong> You never create an account, sign in, or submit an email address, name, or phone number inside the app.</li>
+        <li><strong>Sharing &amp; Reel export:</strong> When you export a mix card image, a 15-second MP4 reel, or a mix link (<code>https://hzen.vietbyte.tech/m/...</code>), the mix recipe is encoded locally into the link or media file on your device and saved or shared only when you explicitly tap Save or Share.</li>
+      </ul>
+
+      <h2>2. Network Access &amp; Optional External Requests</h2>
+      <p>
+        Hzen reaches playback completely offline and makes no background telemetry requests. Network
+        access is only used if you explicitly request optional downloadable catalog content or open
+        a shared mix link. In version 1.0.0 (free launch), in-app purchase paywalls are disabled and
+        no purchase transactions are initiated.
+      </p>
+
+      <h2>3. Android Permissions Explained</h2>
+      <p>
+        Hzen declares only the system permissions required to deliver continuous audio playback,
+        timers, gentle wake-up alarms, and local media exports:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose in Hzen</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+            <td>Keeps ambient soundscapes, Focus/Sleep timers, and the Gentle Wake-Up swell playing reliably in the background and with the screen locked, paired with a visible media notification.</td>
+          </tr>
+          <tr>
+            <td><code>POST_NOTIFICATIONS</code></td>
+            <td>Displays media playback controls, Focus/Sleep countdown notifications, nightly bedtime reminders, and morning wake-up alarm controls on Android 13+.</td>
+          </tr>
+          <tr>
+            <td><code>SCHEDULE_EXACT_ALARM</code></td>
+            <td>Triggers your user-configured Gentle Wake-Up morning swell and nightly bedtime reminder at the exact scheduled minute, even while the device is idle.</td>
+          </tr>
+          <tr>
+            <td><code>USE_FULL_SCREEN_INTENT</code></td>
+            <td>Presents the Gentle Wake-Up alarm screen with Dismiss and Snooze buttons on the lock screen when your scheduled wake-up alarm fires.</td>
+          </tr>
+          <tr>
+            <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>Restores your scheduled Gentle Wake-Up alarm and bedtime reminder after a device reboot, timezone change, or app update.</td>
+          </tr>
+          <tr>
+            <td><code>WAKE_LOCK</code></td>
+            <td>Prevents the CPU from suspending mid-playback during timed Focus, Sleep, or morning wake-up audio sessions.</td>
+          </tr>
+          <tr>
+            <td><code>VIBRATE</code></td>
+            <td>Provides subtle tactile feedback on controls and optional vibration cues for timers and wake-up alarms.</td>
+          </tr>
+          <tr>
+            <td><code>WRITE_EXTERNAL_STORAGE</code><br>(Android 10 / API 29 and below)</td>
+            <td>Allows saving exported mix cards and 15-second MP4 reels to your device gallery on legacy Android versions (scoped storage is used on Android 11+).</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+            <td>Supports optional catalog/pack checks and opening shared mix links; never used for tracking or ads.</td>
+          </tr>
+          <tr>
+            <td><code>com.android.vending.BILLING</code></td>
+            <td>Merged by the standard Google Play Billing library; inactive in v1.0.0 because all features are offered free without paywalls or subscriptions.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Hzen does not knowingly collect personal information from anyone, including children under 13
+        (or the applicable age in your region), as no personal data is collected or transmitted.
+      </p>
+
+      <h2>5. Data Deletion</h2>
+      <p>
+        Because all preferences and saved mixes live locally on your device, you can delete all app
+        data at any time by clearing the app's storage in Android Settings or uninstalling Hzen.
+      </p>
+
+      <h2>6. Changes &amp; Contact</h2>
+      <p>
+        If future versions introduce optional cloud features or downloadable packs, this policy will
+        be updated before release. For privacy questions, contact VietByte Tech Co., Ltd. at
+        <a href="mailto:admin@vietbyte.tech">admin@vietbyte.tech</a>.
+      </p>
+    </section>
+
+    <hr class="lang-divider">
+
+    <section lang="vi" aria-labelledby="vi-title">
+      <h1 id="vi-title" style="font-size: 1.55rem;">Chính sách Quyền riêng tư — Hzen (Tiếng Việt)</h1>
+      <p class="meta">
+        <strong>Đơn vị phát triển:</strong> Công ty TNHH VietByte Tech (VietByte Tech Co., Ltd.)<br>
+        <strong>Mã ứng dụng:</strong> <code>tech.vietbyte.hzen</code><br>
+        <strong>Ngày hiệu lực:</strong> 26/12/2026 &middot; <strong>Email:</strong> <a href="mailto:admin@vietbyte.tech">admin@vietbyte.tech</a>
+      </p>
+
+      <div class="card">
+        <strong>Tóm tắt</strong>
+        <p style="margin-bottom: 0;">
+          Hzen là ứng dụng âm thanh ngủ và tập trung hoạt động ưu tiên ngoại tuyến. Ở phiên bản
+          1.0.0, ứng dụng <strong>không thu thập, không lưu trên máy chủ, không theo dõi và không chia sẻ</strong>
+          bất kỳ dữ liệu cá nhân nào. Ứng dụng không yêu cầu tài khoản, không có quảng cáo và không tích
+          hợp SDK phân tích hành vi hay báo lỗi của bên thứ ba.
+        </p>
+      </div>
+
+      <h2>1. Dữ liệu &amp; Lưu trữ cục bộ</h2>
+      <ul>
+        <li>Toàn bộ âm thanh, bộ tạo nhiễu DSP, khung cảnh, video động và giao diện đều được đóng gói sẵn trong ứng dụng.</li>
+        <li>Các bản mix đã lưu, cài đặt hẹn giờ, lịch Đánh thức nhẹ nhàng, nhắc giờ ngủ và tùy chọn giao diện chỉ được lưu cục bộ trên thiết bị của bạn (SQLite/Drift và bộ nhớ tùy chọn của Android).</li>
+        <li>Khi bạn xuất ảnh thẻ mix, video 15s MP4 hoặc sao chép liên kết mix (<code>https://hzen.vietbyte.tech/m/...</code>), công thức mix được mã hóa trực tiếp trên máy và chỉ lưu/chia sẻ khi bạn chủ động thao tác.</li>
+      </ul>
+
+      <h2>2. Quyền hệ thống Android sử dụng</h2>
+      <ul>
+        <li><strong>Dịch vụ phát nền (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Giữ âm thanh phát liên tục khi tắt màn hình hoặc chuyển ứng dụng, kèm thông báo điều khiển phát.</li>
+        <li><strong>Thông báo (<code>POST_NOTIFICATIONS</code>):</strong> Hiển thị điều khiển phát, đồng hồ đếm giờ Tập trung/Ngủ, nhắc giờ đi ngủ và thông báo đánh thức trên Android 13+.</li>
+        <li><strong>Báo thức chính xác &amp; toàn màn hình (<code>SCHEDULE_EXACT_ALARM</code>, <code>USE_FULL_SCREEN_INTENT</code>):</strong> Kích hoạt âm thanh Đánh thức nhẹ nhàng đúng giờ và hiển thị nút Tắt / Báo lại khi màn hình đang khóa.</li>
+        <li><strong>Khôi phục sau khởi động lại (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Đặt lại lịch báo thức và nhắc giờ ngủ sau khi máy khởi động lại hoặc đổi múi giờ.</li>
+        <li><strong>Giữ CPU thức &amp; Rung (<code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> Tránh gián đoạn âm thanh khi hẹn giờ và phản hồi xúc giác nhẹ nhàng.</li>
+        <li><strong>Bộ nhớ ngoài cũ (<code>WRITE_EXTERNAL_STORAGE</code>, tối đa Android 10):</strong> Lưu thẻ mix hoặc video 15s vào thư viện ảnh trên máy Android đời cũ.</li>
+        <li><strong>Mạng &amp; Thanh toán Play (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.android.vending.BILLING</code>):</strong> Hỗ trợ mở liên kết chia sẻ hoặc tải gói tùy chọn; quyền thanh toán có sẵn từ thư viện Google Play nhưng không hoạt động ở bản 1.0.0 miễn phí hoàn toàn.</li>
+      </ul>
+
+      <h2>3. Xóa dữ liệu &amp; Liên hệ</h2>
+      <p>
+        Bạn có thể xóa toàn bộ dữ liệu cục bộ bất cứ lúc nào bằng cách xóa dữ liệu ứng dụng trong Cài đặt Android hoặc gỡ cài đặt Hzen. Mọi thắc mắc xin gửi về <a href="mailto:admin@vietbyte.tech">admin@vietbyte.tech</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
